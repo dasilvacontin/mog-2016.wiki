@@ -1,4 +1,4 @@
 - `npm init`
-- `npm install --save standard` // install locally and save dep/version in package.json
+- `npm install --save-dev standard` // install locally and save dep/version in package.json as a devDependency
 - add `"lint": "standard"` in `package.json`'s scripts
 - try `npm run lint`, `npm run` to list all scripts
