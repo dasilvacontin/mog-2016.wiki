@@ -1,0 +1,2 @@
+- [ ] got ot atom.io and download .rpm
+- [ ] > sudo zypper install jsahgdf.rpm
