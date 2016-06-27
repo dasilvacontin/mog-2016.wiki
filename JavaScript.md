@@ -304,3 +304,8 @@ class Square extends Polygon {
 const s = new Square(4)
 console.log(s.getArea())
 ```
+
+- [ ] Class Vehicle, Car, Motorbike
+- [ ] getTires()
+- [ ] Class Truck, loadCargo(Array), se pueda llamar multiples veces
+- [ ] logCargo() (print en pantalla de todo el cargo)
