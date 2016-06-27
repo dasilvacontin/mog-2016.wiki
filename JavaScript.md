@@ -174,3 +174,49 @@ f()
 node scope.js
 undefined
 ```
+
+```js
+> var a = {
+... name: 'Joseph',
+... age: 22
+... }
+undefined
+> function sayHi (a) {
+... console.log("Hi I'm " + a.name)
+... }
+undefined
+> sayHi(a)
+Hi I'm Joseph
+undefined
+> function
+> a.sayHi = function () {
+... console.log("Hi I'm " + this.name)
+... }
+[Function]
+> a
+{ name: 'Joseph', age: 22, sayHi: [Function] }
+> a.sayHi()
+Hi I'm Joseph
+undefined
+> var b = { name: 'Lucy' }
+undefined
+> b
+{ name: 'Lucy' }
+> a.sayHi.c
+a.sayHi.constructor
+
+a.sayHi.call         a.sayHi.caller
+
+> a.sayHi.ca
+a.sayHi.call    a.sayHi.caller
+
+> a.sayHi.call(b)
+Hi I'm Lucy
+undefined
+> b.sayHi = a.sayHi
+[Function]
+> a.sayHi === b.sayHi
+true
+> b.sayHi()
+Hi I'm Lucy
+```
