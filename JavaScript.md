@@ -220,3 +220,60 @@ true
 > b.sayHi()
 Hi I'm Lucy
 ```
+
+```
+> function Polygon (width, height) {
+... this.width = width
+... this.height = height
+... console.log("I'm alive!")
+... }
+undefined
+> new Polygon()
+I'm alive!
+Polygon { width: undefined, height: undefined }
+> var p = new Polygon(5,6)
+I'm alive!
+undefined
+> p
+Polygon { width: 5, height: 6 }
+> typeof p
+'object'
+> instanceof Polygon
+...
+> p instanceof Polygon
+true
+> p.constructor
+[Function: Polygon]
+> p.a
+undefined
+> Polygon
+[Function: Polygon]
+> Polygon.pr
+Polygon.propertyIsEnumerable
+
+Polygon.prototype
+
+> Polygon.prototype
+Polygon {}
+> Polygon.prototype.getArea = function () {
+... return this.width * this.height
+... }
+[Function]
+> p
+Polygon { width: 5, height: 6 }
+> p.constructor
+[Function: Polygon]
+> p.constructor.pro
+p.constructor.propertyIsEnumerable
+
+p.constructor.prototype
+
+> p.constructor.prototype
+Polygon { getArea: [Function] }
+> p.constructor.prototype.getArea
+[Function]
+> p.getArea
+[Function]
+> p.getArea()
+30
+```
