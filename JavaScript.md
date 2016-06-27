@@ -318,3 +318,11 @@ undefined
 > Square
 [Function: Square]
 ```
+
+## Destructuring and defaults in function arguments
+```js
+function sayHi ({name, ending = '!'}) {
+  console.log("hi im " + name + ending)
+}
+sayHi({name: 'David'}) // => hi im David!
+```
