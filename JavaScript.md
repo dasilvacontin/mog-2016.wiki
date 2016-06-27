@@ -309,3 +309,12 @@ console.log(s.getArea())
 - [ ] getTires()
 - [ ] Class Truck, loadCargo(Array), se pueda llamar multiples veces
 - [ ] logCargo() (print en pantalla de todo el cargo)
+
+```js
+> const { Polygon, Square } = require('./ES6-classes.js')
+undefined
+> Polygon
+[Function: Polygon]
+> Square
+[Function: Square]
+```
