@@ -1,3 +1,7 @@
+## Ubuntu
+https://codeforgeek.com/2014/09/install-atom-editor-ubuntu-14-04/
+
+## Open Suse
 - [ ] got ot atom.io and download .rpm
 - [ ] `sudo zypper install jsahgdf.rpm`
 - [ ] got to node.js, download Linux Binaries 64-bit
