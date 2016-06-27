@@ -108,4 +108,53 @@ NaN
 > sum(1,2,3)
 3
 
+
+> function sum (a, b) {
+... console.log('got two args', a, b)
+... return a + b
+... }
+undefined
+> sum(1, 2)
+got two args 1 2
+3
+> sum(1)
+got two args 1 undefined
+NaN
+> function sum (a, b) {
+... console.log(arguments)
+... return a + b
+... }
+undefined
+> sum()
+{}
+NaN
+> sum(1)
+{ '0': 1 }
+NaN
+> sum(1, 345, 234, 235)
+{ '0': 1, '1': 345, '2': 234, '3': 235 }
+346
+> typeof []
+'object'
+> var a = [123, 436, 345]
+undefined
+> a[0]
+123
+> a['0']
+123
+> a[1 + 1]
+345
+> a.length
+3
+> a[-1]
+undefined
+> a[6]
+undefined
+> a[6] = 'bar'
+'bar'
+> a.length
+7
+> a
+[ 123, 436, 345, , , , 'bar' ]
+
 ```
