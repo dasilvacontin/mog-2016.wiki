@@ -156,5 +156,21 @@ undefined
 7
 > a
 [ 123, 436, 345, , , , 'bar' ]
+```
 
+scope.js
+```js
+var a = 6
+var f = function () {
+  if (false) {
+    var a = 7
+    console.log(a)
+  }
+  console.log(a)
+}
+f()
+```
+```js
+node scope.js
+undefined
 ```
