@@ -1,4 +1,4 @@
 - [ ] got ot atom.io and download .rpm
 - [ ] `sudo zypper install jsahgdf.rpm`
 - [ ] got to node.js, download Linux Binaries 64-bit
-- [ ] `export PATH=...../.bin:$PATH` >> ~/.bashrc
+- [ ] `cat "export PATH=...../.bin:$PATH" >> ~/.bashrc`
