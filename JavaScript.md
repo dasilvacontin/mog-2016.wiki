@@ -277,3 +277,30 @@ Polygon { getArea: [Function] }
 > p.getArea()
 30
 ```
+
+ES6 Classes
+```js
+class Polygon {
+  constructor (width, height) {
+    this.width = width
+    this.height = height
+  }
+
+  getArea () {
+    return this.width * this.height
+  }
+}
+
+const p = new Polygon(5,6)
+console.log(p.getArea())
+
+class Square extends Polygon {
+  constructor (edge) {
+    super(edge, edge)
+    // Polygon.call(this, edge, edge)
+  }
+}
+
+const s = new Square(4)
+console.log(s.getArea())
+```
