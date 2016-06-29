@@ -30,3 +30,16 @@ socket.on('connect', () => {
   socket.emit('changeDir', 3)
 })
 ```
+
+## Game
+```js
+.turn
+//  socket.id => bikeId
+.players = {
+  'asjkdhfaskdf': 2,
+  'tuwekajgrsfd': 0
+}
+//         'tuw..',     ,'asjk..'
+//          0       1     2
+.sockets = [socket, null, socket]
+```
