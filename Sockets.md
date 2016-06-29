@@ -20,7 +20,7 @@ server.listen(PORT, () => console.log(`listening on ${PORT}`))
 ```
 
 client.js
-```
+```js
 // client.js
 const io = require('socket.io-client')
 const socket = io('http://localhost:3000')
