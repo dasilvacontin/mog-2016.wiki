@@ -5,4 +5,4 @@ NB: If you are using **OpenSuse**, select the 'Standalone' version when download
 - [ ] make sure you are using the `PORT` environment variable provided by Heroku https://github.com/dasilvacontin/mog-2016/blob/solution/src/server.js#L32-L35
 
 ## Deploying from non-master branch to Heroku
-- `git push heroku <your-branch-name>:master
+- `git push heroku <your-branch-name>:master`
