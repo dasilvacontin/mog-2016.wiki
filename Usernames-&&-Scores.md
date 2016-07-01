@@ -1,0 +1,3 @@
+- [ ] { i: 0, j: 5, dir: C.DOWN, alive: true, username: 'dasilva', score: 5, id: socket.id }
+- [ ] increase score of alive players by 1 each time a bike breaks down
+- [ ] when client loads, do `const username = prompt("What's your username?")
