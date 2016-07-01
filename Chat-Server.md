@@ -1,0 +1,1 @@
+- [Rooms and Namespaces](http://socket.io/docs/rooms-and-namespaces/)
