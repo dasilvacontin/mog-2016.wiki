@@ -4,7 +4,7 @@
 - [Simple Socket.io example](https://github.com/dasilvacontin/mog-2016/wiki/Sockets)
 - [Deploy to Heroku](https://github.com/dasilvacontin/mog-2016/wiki/Heroku)
 
-## Project Ideas
+## Project Ideas / Inspiration
 
 - [Turf game, control the biggest area](https://youtu.be/FJHys6YUQiU?t=8s)
 - [Sokoban coop](https://www.youtube.com/watch?v=M9CyHXt_Kfc)
@@ -12,4 +12,7 @@
 - [Advance Wars - turn based strategy game](https://www.youtube.com/watch?v=gj07BISWs0U)
 - [Minimal RTS (real time strategy) game](https://youtu.be/v_RKcr6okqk)
 - [Tank battle - minimal PvP](https://www.youtube.com/watch?v=NIHqyfewiCg)
-- Tower Defense coop or PvP. [Kingdom Rush](https://youtu.be/_j-XlYVZ15Y?t=4m21s). [Warcraft III mod](https://www.youtube.com/watch?v=e3YXZoUorv0).
+- Tower Defense (TD) coop or PvP. [Kingdom Rush](https://youtu.be/_j-XlYVZ15Y?t=4m21s). [Warcraft III mod](https://www.youtube.com/watch?v=e3YXZoUorv0).
+- [Space Invaders, coop or PvP](https://youtu.be/FBT95ytCl8c?t=20s)
+- [Jamestown - top-down shooter](https://www.youtube.com/watch?v=4lI3EmLSTg4)
+- [AirBurst [Hard]](https://youtu.be/jFeNz3y5ta8?t=55s)
