@@ -3,3 +3,11 @@
 - [Basic npm commands](https://github.com/dasilvacontin/mog-2016/wiki/npm-scripts)
 - [Simple Socket.io example](https://github.com/dasilvacontin/mog-2016/wiki/Sockets)
 - [Deploy to Heroku](https://github.com/dasilvacontin/mog-2016/wiki/Heroku)
+
+## Project Ideas
+
+- [Turf game, control the biggest area](https://youtu.be/FJHys6YUQiU?t=8s)
+- [Sokoban coop](https://www.youtube.com/watch?v=M9CyHXt_Kfc)
+- [PuyoPuyo-like](https://www.youtube.com/watch?v=1yh8kgmFNs0)
+- [Advanced Wars - turn based strategy game](https://www.youtube.com/watch?v=gj07BISWs0U)
+- [Minimal RTS (real time strategy) game](https://youtu.be/v_RKcr6okqk)
