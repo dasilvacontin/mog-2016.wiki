@@ -13,6 +13,6 @@
 - [Close Castles - Minimal RTS (real time strategy) game](https://youtu.be/v_RKcr6okqk)
 - [Tank battle / 2d shooter - minimal PvP](https://www.youtube.com/watch?v=NIHqyfewiCg)
 - Tower Defense (TD) coop or PvP. [Kingdom Rush](https://youtu.be/_j-XlYVZ15Y?t=4m21s). [Warcraft III mod](https://www.youtube.com/watch?v=e3YXZoUorv0).
-- [Space Invaders, coop or PvP](https://youtu.be/FBT95ytCl8c?t=20s)
+- [Space Invaders, coop or PvP](https://youtu.be/FBT95ytCl8c?t=20s) [(assets)](http://kenney.nl/assets/space-shooter-redux)
 - [Jamestown - top-down shooter](https://www.youtube.com/watch?v=4lI3EmLSTg4)
 - [Desktop Dungeons - dungeon crawler](https://youtu.be/kNA6vvEfhoQ?t=1m31s)
