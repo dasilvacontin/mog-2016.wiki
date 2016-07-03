@@ -1,1 +1,5 @@
-Welcome to the mog-2016 wiki!
+- [Setup Node.js and Atom on your machine](https://github.com/dasilvacontin/mog-2016/wiki/Setup)
+- [Basic JavaScript for programmers](https://github.com/dasilvacontin/mog-2016/wiki/JavaScript)
+- [Basic npm commands](https://github.com/dasilvacontin/mog-2016/wiki/npm-scripts)
+- [Simple Socket.io example](https://github.com/dasilvacontin/mog-2016/wiki/Sockets)
+- [Deploy to Heroku](https://github.com/dasilvacontin/mog-2016/wiki/Heroku)
