@@ -1,3 +1,8 @@
+- [Global Composition Modes](http://www.w3schools.com/tags/canvas_globalcompositeoperation.asp)
+- [Canvas tutorials](http://www.html5canvastutorials.com/)
+- [Tint images](https://github.com/dasilvacontin/imgdye)
+- [Sounds using Howler](https://github.com/goldfire/howler.js/) - [Example](https://github.com/dasilvacontin/dasilvacontin.github.io/blob/master/src/main.js#L3-L9)
+
 main.js
 ```js
 /* global myCanvas */
