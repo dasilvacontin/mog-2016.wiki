@@ -24,3 +24,5 @@
   }
 }
 ```
+
+[Semver](http://semver.org/)
