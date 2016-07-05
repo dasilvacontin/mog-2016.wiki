@@ -2,6 +2,7 @@
 - [Basic JavaScript for programmers](https://github.com/dasilvacontin/mog-2016/wiki/JavaScript)
 - [Basic npm commands](https://github.com/dasilvacontin/mog-2016/wiki/npm-scripts)
 - [Simple Socket.io example](https://github.com/dasilvacontin/mog-2016/wiki/Sockets)
+- [dfs and bfs](https://github.com/dasilvacontin/web-experiments)
 - [Deploy to Heroku](https://github.com/dasilvacontin/mog-2016/wiki/Heroku)
 
 ## Project Ideas / Inspiration
