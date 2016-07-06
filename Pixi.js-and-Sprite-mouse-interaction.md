@@ -1,3 +1,5 @@
+Code: [https://github.com/dasilvacontin/pixi-example](https://github.com/dasilvacontin/pixi-example)
+
 ```js
 const PIXI = require('pixi.js')
 var renderer = new PIXI.WebGLRenderer(800, 600)
