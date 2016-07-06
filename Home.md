@@ -2,6 +2,8 @@
 - [Basic JavaScript for programmers](https://github.com/dasilvacontin/mog-2016/wiki/JavaScript)
 - [Canvas drawing and context save/restore](https://github.com/dasilvacontin/mog-2016/wiki/Canvas)
 - [Basic npm commands](https://github.com/dasilvacontin/mog-2016/wiki/npm-scripts)
+- [Animation with GreenSock](https://github.com/dasilvacontin/mog-2016/wiki/Animation-with-GreenSock)
+- [Pixi.js and mouse interaction](https://github.com/dasilvacontin/pixi-example)
 - [Simple Socket.io example](https://github.com/dasilvacontin/mog-2016/wiki/Sockets)
 - [dfs and bfs](https://github.com/dasilvacontin/web-experiments)
 - [Deploy to Heroku](https://github.com/dasilvacontin/mog-2016/wiki/Heroku)
