@@ -1,4 +1,5 @@
-```jsconst PIXI = require('pixi.js')
+```js
+const PIXI = require('pixi.js')
 var renderer = new PIXI.WebGLRenderer(800, 600)
 
 // The renderer will create a canvas element for you that you can then insert into the DOM.
