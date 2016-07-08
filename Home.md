@@ -4,6 +4,7 @@
 - [Basic npm commands](https://github.com/dasilvacontin/mog-2016/wiki/npm-scripts)
 - [Animation with GreenSock](https://github.com/dasilvacontin/mog-2016/wiki/Animation-with-GreenSock)
 - [Pixi.js and mouse interaction](https://github.com/dasilvacontin/pixi-example)
+- [Sound using Howler](https://github.com/goldfire/howler.js/) - [Example](https://github.com/dasilvacontin/dasilvacontin.github.io/blob/master/src/main.js#L3-L9)
 - [Simple Socket.io example](https://github.com/dasilvacontin/mog-2016/wiki/Sockets)
 - [dfs and bfs](https://github.com/dasilvacontin/web-experiments)
 - [Deploy to Heroku](https://github.com/dasilvacontin/mog-2016/wiki/Heroku)
