@@ -22,3 +22,7 @@
 - [Jamestown - top-down shooter](https://www.youtube.com/watch?v=4lI3EmLSTg4)
 - [Desktop Dungeons - dungeon crawler](https://youtu.be/kNA6vvEfhoQ?t=1m31s)
 - [Hordes](http://www.hordes.fr/)
+
+## Final Projects
+
+- [AG Drift](https://github.com/dasilvacontin/ag-drift)
